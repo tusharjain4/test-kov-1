@@ -1,0 +1,67 @@
+{
+  "name": "Koviddha",
+  "role": "Product Designer",
+  "tagline": "Product Designer passionate about crafting immersive, accessible experiences through end-to-end UI/UX, interaction design, and robust visual systems.",
+  "about": "As a Product Designer, I possess a strong foundation in UI/UX, interaction design, and visual systems. My expertise spans end-to-end design execution, design systems, and comprehensive user research. I excel at solving complex user challenges, meticulously designing clear information architecture and intuitive user flows to create highly usable experiences. I value collaborative partnerships with product managers, engineers, and stakeholders to define requirements and deliver truly immersive, accessible solutions.",
+  "currentRole": "Product Design Intern at Adizen.ai (Aug 2025 - Current)",
+  "highlights": [
+    "Built a comprehensive design system and interface for an Application Performance Monitoring tool. Spearheaded the project setup and product planning.",
+    "Designed the end-to-end UI/UX and information architecture for complex platforms, including a commodity marketplace app and an industrial gas trading platform.",
+    "Designed intuitive interfaces and user flows for specialized sports and mental health management systems. Streamlined client-facing booking flows and therapist dashboards based on continuous user feedback and testing.",
+    "Designed high-fidelity Interface covering the entire interactive onboarding flow of a community events application.",
+    "Built a reusable design component library, collaborating closely with engineers and visual designers.",
+    "Conducted usability testing with 20+ users and analyzed the data to identify and resolve issues in the existing user experience, iterating based on findings."
+  ],
+  "skills": [
+    {
+      "name": "Skills",
+      "skills": [
+        "UI/UX Design",
+        "Interaction Design",
+        "Visual Systems",
+        "Typography",
+        "Accessibility",
+        "Usability Testing",
+        "Microinteractions",
+        "Rapid Prototyping",
+        "Design Systems",
+        "Figma",
+        "Framer",
+        "Adobe Suite",
+        "Sketch",
+        "Jitter"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "zenflow",
+      "description": "Designed a mindful wellness application, focusing on user-centric flows and calming visual aesthetics to enhance daily well-being.",
+      "tech": []
+    },
+    {
+      "name": "yos",
+      "description": "Developed the user experience and interface for a community-driven platform, fostering engagement and seamless interaction among users.",
+      "tech": []
+    },
+    {
+      "name": "silendr",
+      "description": "Crafted an intuitive scheduling and event management application, optimizing user flows for efficient planning and coordination.",
+      "tech": []
+    },
+    {
+      "name": "nsks",
+      "description": "Conceptualized and designed a versatile internal knowledge-sharing system, enhancing team collaboration and information accessibility.",
+      "tech": []
+    },
+    {
+      "name": "apm",
+      "description": "Led the UI/UX design and information architecture for an Application Performance Monitoring (APM) tool, focusing on clear data visualization and streamlined workflows for developers.",
+      "tech": []
+    }
+  ],
+  "contact": {
+    "email": "koviddhz@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/koviddha/"
+  }
+}
